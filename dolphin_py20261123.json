@@ -8,6 +8,18 @@
       "api": "./py/SupJavBlog.py"
     },
     {
+      "key": "色花堂",
+      "name": "色花堂🔞｜🔞",
+      "type": 3,
+      "api": "./py/色花堂🔞.py"
+    },
+    {
+      "key": "51黑料网",
+      "name": "51黑料网｜🔞",
+      "type": 3,
+      "api": "./py/51黑料网🔞.py"
+    },
+    {
       "key": "花千骨",
       "name": "花千骨AV｜🔞",
       "type": 3,
