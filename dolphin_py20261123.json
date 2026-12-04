@@ -8,6 +8,24 @@
       "api": "./py/SupJavBlog.py"
     },
     {
+      "key": "杏色吧🔞",
+      "name": "杏色吧｜🔞",
+      "type": 3,
+      "api": "./py/杏色吧🔞.py"
+    },
+    {
+      "key": "forhertube",
+      "name": "forhertube｜🔞",
+      "type": 3,
+      "api": "./py/forhertube.py"
+    },
+    {
+      "key": "天美影院🔞",
+      "name": "天美影院｜🔞",
+      "type": 3,
+      "api": "./py/天美影院🔞.py"
+    },
+    {
       "key": "色花堂",
       "name": "色花堂🔞｜🔞",
       "type": 3,
