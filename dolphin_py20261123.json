@@ -14,6 +14,18 @@
       "api": "./py/杏色吧🔞.py"
     },
     {
+      "key": "18AV",
+      "name": "18AV｜🔞",
+      "type": 3,
+      "api": "./py/18AV.py"
+    },
+    {
+      "key": "小黄鸭",
+      "name": "小黄鸭🔞",
+      "type": 3,
+      "api": "./py/小黄鸭🔞.py"
+    },
+    {
       "key": "forhertube",
       "name": "forhertube｜🔞",
       "type": 3,
