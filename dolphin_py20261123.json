@@ -19,6 +19,24 @@
       "type": 3,
       "api": "./py/18AV.py"
     },
+        {
+      "key": "PikPak分享-v3",
+      "name": "PikPak分享-v3",
+      "type": 3,
+      "api": "./py/PikPak分享-v3.py"
+    },
+        {
+      "key": "PikPak解析",
+      "name": "PikPak解析",
+      "type": 3,
+      "api": "./py/PikPak解析.py"
+    },
+        {
+      "key": "PikPak资源",
+      "name": "PikPak资源",
+      "type": 3,
+      "api": "./py/PikPak资源.py"
+    },
     {
       "key": "色途AI无码",
       "name": "色途AI无码｜🔞",
